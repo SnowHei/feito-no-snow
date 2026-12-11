@@ -1,0 +1,142 @@
+{
+  "jogos": [
+    {
+      "id": "project-frigus",
+      "nome": "Project Frigus",
+      "selo": "Demo",
+      "resumo": "Você acorda amarrado a uma cama numa mansão isolada pela nevasca. Alguém fez alguma coisa com você, e ainda está na casa.",
+      "sobre": [
+        "Cory foi atrás dos amigos que sumiram explorando uma mansão abandonada. Acordou preso a uma cama, com uma agulha no braço e uma pergunta na cabeça: o que fizeram com ele? Lá fora, a nevasca fecha todas as saídas.",
+        "Project Frigus é um terror em primeira pessoa no espírito dos survival horrors clássicos: explore a casa com o isqueiro na mão, resolva puzzles, administre um inventário apertado e salve o progresso em fitas cassete. No sótão, alguma coisa espera. E ela ouve tudo.",
+        "A demo vai do despertar até a fuga pelo portão, passando pela casa, pelo sótão e pela garagem, com 8 conquistas que viram troféus no Snow."
+      ],
+      "genero": "Terror · Survival horror · 1 jogador",
+      "duracao": "cerca de 1 hora de demo",
+      "desenvolvedor": "Whitehollow",
+      "idiomas": "Português e inglês",
+      "controle": "Teclado e mouse ou controle",
+      "requisitos": [
+        [
+          "Sistema",
+          "Windows 10/11 (64 bits)"
+        ],
+        [
+          "Memória",
+          "8 GB"
+        ],
+        [
+          "Placa de vídeo",
+          "GTX 1060 6 GB ou parecida"
+        ],
+        [
+          "Espaço",
+          "4 GB livres"
+        ]
+      ],
+      "capa": "https://raw.githubusercontent.com/SnowHei/feito-no-snow/main/imagens/project-frigus/capa.jpg",
+      "fundo": "https://raw.githubusercontent.com/SnowHei/feito-no-snow/main/imagens/project-frigus/fundo.jpg",
+      "prints": [],
+      "exe": "ProjectFrigus.exe",
+      "pastaUsuario": "Project Frigus",
+      "conquistas": [
+        {
+          "id": "sotao",
+          "nome": "O que dorme lá em cima",
+          "descricao": "Chegar ao sótão.",
+          "nivel": "bronze",
+          "icone": "🪜",
+          "secreta": false
+        },
+        {
+          "id": "gerador",
+          "nome": "Faça-se a luz",
+          "descricao": "Ligar o gerador.",
+          "nivel": "bronze",
+          "icone": "💡",
+          "secreta": false
+        },
+        {
+          "id": "bem_vindo",
+          "nome": "Bem-vindo à casa",
+          "descricao": "Morrer pela primeira vez.",
+          "nivel": "bronze",
+          "icone": "💀",
+          "secreta": true
+        },
+        {
+          "id": "ela_ouve",
+          "nome": "Ela ouve tudo",
+          "descricao": "Escapar da Woman Horror depois que ela vier atrás de você.",
+          "nivel": "prata",
+          "icone": "👂",
+          "secreta": true
+        },
+        {
+          "id": "duas_balas",
+          "nome": "Duas balas",
+          "descricao": "Sobreviver à emboscada do diretor.",
+          "nivel": "prata",
+          "icone": "🔫",
+          "secreta": true
+        },
+        {
+          "id": "caderno",
+          "nome": "Caderno cheio",
+          "descricao": "Completar o diário do Cory.",
+          "nivel": "prata",
+          "icone": "📓",
+          "secreta": false
+        },
+        {
+          "id": "project_frigus",
+          "nome": "Project Frigus",
+          "descricao": "Terminar a demo.",
+          "nivel": "ouro",
+          "icone": "❄️",
+          "secreta": false
+        },
+        {
+          "id": "sem_rebobinar",
+          "nome": "Sem rebobinar",
+          "descricao": "Terminar a demo sem morrer nenhuma vez.",
+          "nivel": "ouro",
+          "icone": "📼",
+          "secreta": false
+        }
+      ],
+      "versao": "0.1",
+      "data": "2026-12-11",
+      "novidades": [
+        {
+          "versao": "0.1",
+          "data": "2026-12-11",
+          "texto": "Primeira versão pública"
+        }
+      ],
+      "arquivos": [
+        {
+          "caminho": "ProjectFrigus.exe",
+          "url": "https://github.com/SnowHei/feito-no-snow/releases/download/project-frigus-v0.1/ProjectFrigus.exe",
+          "tamanho": 104577024,
+          "sha1": "f19471d15f74176d1ae110c46dc28b5cb343c6f8"
+        },
+        {
+          "caminho": "ProjectFrigus.pck",
+          "url": "",
+          "tamanho": 3461802151,
+          "sha1": "e82357a33f9b2108af6c52e7256073268a89dd77",
+          "partes": [
+            {
+              "url": "https://github.com/SnowHei/feito-no-snow/releases/download/project-frigus-v0.1/ProjectFrigus.pck.parte1",
+              "tamanho": 1992294400
+            },
+            {
+              "url": "https://github.com/SnowHei/feito-no-snow/releases/download/project-frigus-v0.1/ProjectFrigus.pck.parte2",
+              "tamanho": 1469507751
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
