@@ -104,9 +104,14 @@
           "secreta": false
         }
       ],
-      "versao": "0.1",
-      "data": "2026-12-11",
+      "versao": "0.2",
+      "data": "2026-12-19",
       "novidades": [
+        {
+          "versao": "0.2",
+          "data": "2026-12-19",
+          "texto": "A grade do sótão agora abre para o lado certo, a luz da lua no hall não tem mais pontinhos piscando e o mapa passa a anotar as mudanças da casa (parede que desabou, passagens e portas que abriram)."
+        },
         {
           "versao": "0.1",
           "data": "2026-12-11",
@@ -123,16 +128,16 @@
         {
           "caminho": "ProjectFrigus.pck",
           "url": "",
-          "tamanho": 3461802151,
-          "sha1": "e82357a33f9b2108af6c52e7256073268a89dd77",
+          "tamanho": 3493175661,
+          "sha1": "401a2c0f6e7038d78c8ffc7a4f4dca83b4408ddf",
           "partes": [
             {
-              "url": "https://github.com/SnowHei/feito-no-snow/releases/download/project-frigus-v0.1/ProjectFrigus.pck.parte1",
+              "url": "https://github.com/SnowHei/feito-no-snow/releases/download/project-frigus-v0.2/ProjectFrigus.pck.parte1",
               "tamanho": 1992294400
             },
             {
-              "url": "https://github.com/SnowHei/feito-no-snow/releases/download/project-frigus-v0.1/ProjectFrigus.pck.parte2",
-              "tamanho": 1469507751
+              "url": "https://github.com/SnowHei/feito-no-snow/releases/download/project-frigus-v0.2/ProjectFrigus.pck.parte2",
+              "tamanho": 1500881261
             }
           ]
         }
